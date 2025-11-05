@@ -1,0 +1,394 @@
+2025-11-04 11:23:21,448 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.111:5000
+2025-11-04 11:23:21,449 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-04 11:23:21,461 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-04 11:23:23,445 - werkzeug - WARNING -  * Debugger is active!
+2025-11-04 11:23:23,449 - werkzeug - INFO -  * Debugger PIN: 132-864-973
+2025-11-04 11:23:34,492 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 11:23:34] "[36mGET / HTTP/1.1[0m" 304 -
+2025-11-04 11:23:34,751 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 11:23:34] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-11-04 11:23:34,833 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 11:23:34] "[36mGET /app.js HTTP/1.1[0m" 304 -
+2025-11-04 11:23:34,895 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 11:23:34] "GET /api/estado-gemini HTTP/1.1" 200 -
+2025-11-04 11:24:58,492 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\werkzeug\\debug\\__init__.py', reloading
+2025-11-04 11:24:58,546 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\werkzeug\\serving.py', reloading
+2025-11-04 11:24:58,566 - werkzeug - INFO -  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\\Lib\\_strptime.py', reloading
+2025-11-04 11:24:58,577 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 11:24:58] "POST /api/procesar-lenguaje HTTP/1.1" 200 -
+2025-11-04 11:25:00,982 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-04 11:25:03,212 - werkzeug - WARNING -  * Debugger is active!
+2025-11-04 11:25:03,219 - werkzeug - INFO -  * Debugger PIN: 132-864-973
+2025-11-04 11:27:53,820 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 11:27:53] "POST /api/procesar-lenguaje HTTP/1.1" 200 -
+2025-11-04 11:28:21,259 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 11:28:21] "POST /api/procesar-lenguaje HTTP/1.1" 200 -
+2025-11-04 12:02:26,848 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.10.3:5000
+2025-11-04 12:02:26,848 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-04 12:02:26,859 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-04 12:02:28,603 - werkzeug - WARNING -  * Debugger is active!
+2025-11-04 12:02:28,608 - werkzeug - INFO -  * Debugger PIN: 132-864-973
+2025-11-04 12:02:47,582 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\Desktop\\UMG\\ANALISIS DE SISTEMAS II\\Agente_Planificador_Web\\backend\\agente_planificador.py', reloading
+2025-11-04 12:02:47,790 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\google\\ai\\generativelanguage_v1beta\\types\\content.py', reloading
+2025-11-04 12:02:47,810 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\PIL\\__init__.py', reloading
+2025-11-04 12:02:47,815 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\PIL\\Image.py', reloading
+2025-11-04 12:02:47,882 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\PIL\\ImageFile.py', reloading
+2025-11-04 12:02:47,988 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\IPython\\__init__.py', reloading
+2025-11-04 12:02:47,993 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\IPython\\display.py', reloading
+2025-11-04 12:02:47,995 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\IPython\\core\\display_functions.py', reloading
+2025-11-04 12:02:47,998 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\IPython\\lib\\display.py', reloading
+2025-11-04 12:02:48,033 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\IPython\\core\\display.py', reloading
+2025-11-04 12:02:50,486 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-04 12:02:52,565 - werkzeug - WARNING -  * Debugger is active!
+2025-11-04 12:02:52,568 - werkzeug - INFO -  * Debugger PIN: 132-864-973
+2025-11-04 12:03:25,848 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.10.3:5000
+2025-11-04 12:03:25,849 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-04 12:03:25,858 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-04 12:03:27,837 - werkzeug - WARNING -  * Debugger is active!
+2025-11-04 12:03:27,842 - werkzeug - INFO -  * Debugger PIN: 132-864-973
+2025-11-04 12:05:11,826 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\google\\generativeai\\models.py', reloading
+2025-11-04 12:05:11,901 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\google\\ai\\generativelanguage\\__init__.py', reloading
+2025-11-04 12:05:11,994 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\Desktop\\UMG\\ANALISIS DE SISTEMAS II\\Agente_Planificador_Web\\backend\\gemini_processor.py', reloading
+2025-11-04 12:05:11,998 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\Desktop\\UMG\\ANALISIS DE SISTEMAS II\\Agente_Planificador_Web\\backend\\gemini_processor.py', reloading
+2025-11-04 12:05:12,036 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\google\\ai\\generativelanguage_v1beta\\services\\model_service\\client.py', reloading
+2025-11-04 12:05:15,121 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-04 12:05:17,804 - werkzeug - WARNING -  * Debugger is active!
+2025-11-04 12:05:17,808 - werkzeug - INFO -  * Debugger PIN: 132-864-973
+2025-11-04 12:06:10,460 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.10.3:5000
+2025-11-04 12:06:10,460 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-04 12:06:10,468 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-04 12:06:12,505 - werkzeug - WARNING -  * Debugger is active!
+2025-11-04 12:06:12,509 - werkzeug - INFO -  * Debugger PIN: 132-864-973
+2025-11-04 12:06:59,621 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:06:59] "[36mGET / HTTP/1.1[0m" 304 -
+2025-11-04 12:06:59,843 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:06:59] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-11-04 12:06:59,995 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:06:59] "[36mGET /app.js HTTP/1.1[0m" 304 -
+2025-11-04 12:07:00,212 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:07:00] "GET /api/estado-gemini HTTP/1.1" 200 -
+2025-11-04 12:07:23,610 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:07:23] "POST /api/procesar-lenguaje HTTP/1.1" 200 -
+2025-11-04 12:08:04,358 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:08:04] "POST /api/generar-plan HTTP/1.1" 200 -
+2025-11-04 12:08:32,769 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:08:32] "POST /api/generar-plan HTTP/1.1" 200 -
+2025-11-04 12:09:28,741 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:09:28] "POST /api/procesar-lenguaje HTTP/1.1" 200 -
+2025-11-04 12:10:46,001 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.10.3:5000
+2025-11-04 12:10:46,002 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-04 12:10:46,013 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-04 12:10:49,002 - werkzeug - WARNING -  * Debugger is active!
+2025-11-04 12:10:49,007 - werkzeug - INFO -  * Debugger PIN: 132-864-973
+2025-11-04 12:13:26,817 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:13:26] "[36mGET / HTTP/1.1[0m" 304 -
+2025-11-04 12:13:27,061 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:13:27] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-11-04 12:13:27,159 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:13:27] "[36mGET /app.js HTTP/1.1[0m" 304 -
+2025-11-04 12:13:27,171 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:13:27] "GET /api/estado-gemini HTTP/1.1" 200 -
+2025-11-04 12:14:02,440 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\flask\\app.py', reloading
+2025-11-04 12:14:03,066 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:14:03] "POST /api/generar-plan HTTP/1.1" 200 -
+2025-11-04 12:14:06,268 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-04 12:14:08,659 - werkzeug - WARNING -  * Debugger is active!
+2025-11-04 12:14:08,665 - werkzeug - INFO -  * Debugger PIN: 132-864-973
+2025-11-04 12:16:34,963 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\flask\\typing.py', reloading
+2025-11-04 12:16:34,966 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\werkzeug\\wrappers\\__init__.py', reloading
+2025-11-04 12:16:34,967 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\werkzeug\\wrappers\\response.py', reloading
+2025-11-04 12:16:34,978 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\werkzeug\\sansio\\response.py', reloading
+2025-11-04 12:16:34,988 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\werkzeug\\datastructures\\__init__.py', reloading
+2025-11-04 12:16:34,994 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\werkzeug\\datastructures\\headers.py', reloading
+2025-11-04 12:16:35,016 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\flask\\json\\__init__.py', reloading
+2025-11-04 12:16:35,018 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\flask\\wrappers.py', reloading
+2025-11-04 12:16:35,019 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\flask\\globals.py', reloading
+2025-11-04 12:16:35,026 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\werkzeug\\wrappers\\request.py', reloading
+2025-11-04 12:16:35,034 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\werkzeug\\sansio\\request.py', reloading
+2025-11-04 12:16:35,041 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\werkzeug\\utils.py', reloading
+2025-11-04 12:16:35,049 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\werkzeug\\_internal.py', reloading
+2025-11-04 12:16:37,969 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-04 12:16:40,082 - werkzeug - WARNING -  * Debugger is active!
+2025-11-04 12:16:40,086 - werkzeug - INFO -  * Debugger PIN: 132-864-973
+2025-11-04 12:17:38,272 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\Desktop\\UMG\\ANALISIS DE SISTEMAS II\\Agente_Planificador_Web\\backend\\server.py', reloading
+2025-11-04 12:17:38,272 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\Desktop\\UMG\\ANALISIS DE SISTEMAS II\\Agente_Planificador_Web\\backend\\server.py', reloading
+2025-11-04 12:17:40,917 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-04 12:17:43,596 - werkzeug - WARNING -  * Debugger is active!
+2025-11-04 12:17:43,601 - werkzeug - INFO -  * Debugger PIN: 132-864-973
+2025-11-04 12:17:50,296 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\Desktop\\UMG\\ANALISIS DE SISTEMAS II\\Agente_Planificador_Web\\backend\\gemini_processor.py', reloading
+2025-11-04 12:17:50,304 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\Desktop\\UMG\\ANALISIS DE SISTEMAS II\\Agente_Planificador_Web\\backend\\gemini_processor.py', reloading
+2025-11-04 12:17:50,305 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\Desktop\\UMG\\ANALISIS DE SISTEMAS II\\Agente_Planificador_Web\\backend\\gemini_processor.py', reloading
+2025-11-04 12:17:53,107 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-04 12:17:55,238 - gemini_processor - INFO - INFO - Usando modelo: gemini-1.0-pro
+2025-11-04 12:17:55,735 - gemini_processor - INFO - INFO - Gemini AI configurado correctamente
+2025-11-04 12:17:55,765 - werkzeug - WARNING -  * Debugger is active!
+2025-11-04 12:17:55,770 - werkzeug - INFO -  * Debugger PIN: 132-864-973
+2025-11-04 12:18:26,695 - gemini_processor - INFO - INFO - Usando modelo: gemini-1.0-pro
+2025-11-04 12:18:27,188 - gemini_processor - INFO - INFO - Gemini AI configurado correctamente
+2025-11-04 12:18:27,226 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.10.3:5000
+2025-11-04 12:18:27,226 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-04 12:18:27,238 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-04 12:18:28,887 - gemini_processor - INFO - INFO - Usando modelo: gemini-1.0-pro
+2025-11-04 12:18:29,504 - gemini_processor - INFO - INFO - Gemini AI configurado correctamente
+2025-11-04 12:18:29,527 - werkzeug - WARNING -  * Debugger is active!
+2025-11-04 12:18:29,531 - werkzeug - INFO -  * Debugger PIN: 132-864-973
+2025-11-04 12:18:44,497 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:18:44] "[36mGET / HTTP/1.1[0m" 304 -
+2025-11-04 12:18:44,763 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:18:44] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-11-04 12:18:44,843 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:18:44] "[36mGET /app.js HTTP/1.1[0m" 304 -
+2025-11-04 12:18:45,134 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:18:45] "GET /api/estado-gemini HTTP/1.1" 200 -
+2025-11-04 12:18:54,158 - gemini_processor - INFO - INFO - Enviando prompt a Gemini...
+2025-11-04 12:18:54,576 - gemini_processor - ERROR - ERROR - Error en procesar_texto_avanzado: 404 models/gemini-1.0-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-04 12:18:54,633 - root - INFO -  Procesamiento completado. Fuente: procesador_basico, Datos extraídos: 5 campos
+2025-11-04 12:18:54,645 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:18:54] "POST /api/procesar-lenguaje HTTP/1.1" 200 -
+2025-11-04 12:19:05,891 - gemini_processor - INFO - INFO - Enviando prompt a Gemini...
+2025-11-04 12:19:06,030 - gemini_processor - ERROR - ERROR - Error en procesar_texto_avanzado: 404 models/gemini-1.0-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-04 12:19:06,121 - root - INFO -  Procesamiento completado. Fuente: procesador_basico, Datos extraídos: 5 campos
+2025-11-04 12:19:06,127 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:19:06] "POST /api/procesar-lenguaje HTTP/1.1" 200 -
+2025-11-04 12:20:17,025 - gemini_processor - INFO - INFO - Enviando prompt a Gemini...
+2025-11-04 12:20:17,170 - gemini_processor - ERROR - ERROR - Error en procesar_texto_avanzado: 404 models/gemini-1.0-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-04 12:20:17,236 - root - INFO -  Procesamiento completado. Fuente: procesador_basico, Datos extraídos: 5 campos
+2025-11-04 12:20:17,240 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:20:17] "POST /api/procesar-lenguaje HTTP/1.1" 200 -
+2025-11-04 12:25:41,963 - gemini_processor - INFO - Gemini API configurada
+2025-11-04 12:25:42,554 - gemini_processor - INFO - Modelos disponibles: ['models/embedding-gecko-001', 'models/gemini-2.5-pro-preview-03-25', 'models/gemini-2.5-flash-preview-05-20', 'models/gemini-2.5-flash', 'models/gemini-2.5-flash-lite-preview-06-17', 'models/gemini-2.5-pro-preview-05-06', 'models/gemini-2.5-pro-preview-06-05', 'models/gemini-2.5-pro', 'models/gemini-2.0-flash-exp', 'models/gemini-2.0-flash', 'models/gemini-2.0-flash-001', 'models/gemini-2.0-flash-exp-image-generation', 'models/gemini-2.0-flash-lite-001', 'models/gemini-2.0-flash-lite', 'models/gemini-2.0-flash-preview-image-generation', 'models/gemini-2.0-flash-lite-preview-02-05', 'models/gemini-2.0-flash-lite-preview', 'models/gemini-2.0-pro-exp', 'models/gemini-2.0-pro-exp-02-05', 'models/gemini-exp-1206', 'models/gemini-2.0-flash-thinking-exp-01-21', 'models/gemini-2.0-flash-thinking-exp', 'models/gemini-2.0-flash-thinking-exp-1219', 'models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/learnlm-2.0-flash-experimental', 'models/gemma-3-1b-it', 'models/gemma-3-4b-it', 'models/gemma-3-12b-it', 'models/gemma-3-27b-it', 'models/gemma-3n-e4b-it', 'models/gemma-3n-e2b-it', 'models/gemini-flash-latest', 'models/gemini-flash-lite-latest', 'models/gemini-pro-latest', 'models/gemini-2.5-flash-lite', 'models/gemini-2.5-flash-image-preview', 'models/gemini-2.5-flash-image', 'models/gemini-2.5-flash-preview-09-2025', 'models/gemini-2.5-flash-lite-preview-09-2025', 'models/gemini-robotics-er-1.5-preview', 'models/gemini-2.5-computer-use-preview-10-2025', 'models/embedding-001', 'models/text-embedding-004', 'models/gemini-embedding-exp-03-07', 'models/gemini-embedding-exp', 'models/gemini-embedding-001', 'models/aqa', 'models/imagen-3.0-generate-002', 'models/imagen-4.0-generate-preview-06-06', 'models/imagen-4.0-ultra-generate-preview-06-06', 'models/imagen-4.0-generate-001', 'models/imagen-4.0-ultra-generate-001', 'models/imagen-4.0-fast-generate-001', 'models/veo-2.0-generate-001', 'models/veo-3.0-generate-preview', 'models/veo-3.0-fast-generate-preview', 'models/veo-3.0-generate-001', 'models/veo-3.0-fast-generate-001', 'models/veo-3.1-generate-preview', 'models/veo-3.1-fast-generate-preview', 'models/gemini-2.0-flash-live-001', 'models/gemini-live-2.5-flash-preview', 'models/gemini-2.5-flash-live-preview', 'models/gemini-2.5-flash-native-audio-latest', 'models/gemini-2.5-flash-native-audio-preview-09-2025']
+2025-11-04 12:25:43,875 - gemini_processor - INFO - Usando primer modelo disponible: models/embedding-gecko-001
+2025-11-04 12:25:44,291 - gemini_processor - WARNING - Test de conexión falló: 404 models/embedding-gecko-001 is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-04 12:25:44,292 - gemini_processor - INFO - Gemini AI configurado correctamente
+2025-11-04 12:25:44,322 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.10.3:5000
+2025-11-04 12:25:44,322 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-04 12:25:44,332 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-04 12:25:45,695 - gemini_processor - INFO - Gemini API configurada
+2025-11-04 12:25:46,165 - gemini_processor - INFO - Modelos disponibles: ['models/embedding-gecko-001', 'models/gemini-2.5-pro-preview-03-25', 'models/gemini-2.5-flash-preview-05-20', 'models/gemini-2.5-flash', 'models/gemini-2.5-flash-lite-preview-06-17', 'models/gemini-2.5-pro-preview-05-06', 'models/gemini-2.5-pro-preview-06-05', 'models/gemini-2.5-pro', 'models/gemini-2.0-flash-exp', 'models/gemini-2.0-flash', 'models/gemini-2.0-flash-001', 'models/gemini-2.0-flash-exp-image-generation', 'models/gemini-2.0-flash-lite-001', 'models/gemini-2.0-flash-lite', 'models/gemini-2.0-flash-preview-image-generation', 'models/gemini-2.0-flash-lite-preview-02-05', 'models/gemini-2.0-flash-lite-preview', 'models/gemini-2.0-pro-exp', 'models/gemini-2.0-pro-exp-02-05', 'models/gemini-exp-1206', 'models/gemini-2.0-flash-thinking-exp-01-21', 'models/gemini-2.0-flash-thinking-exp', 'models/gemini-2.0-flash-thinking-exp-1219', 'models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/learnlm-2.0-flash-experimental', 'models/gemma-3-1b-it', 'models/gemma-3-4b-it', 'models/gemma-3-12b-it', 'models/gemma-3-27b-it', 'models/gemma-3n-e4b-it', 'models/gemma-3n-e2b-it', 'models/gemini-flash-latest', 'models/gemini-flash-lite-latest', 'models/gemini-pro-latest', 'models/gemini-2.5-flash-lite', 'models/gemini-2.5-flash-image-preview', 'models/gemini-2.5-flash-image', 'models/gemini-2.5-flash-preview-09-2025', 'models/gemini-2.5-flash-lite-preview-09-2025', 'models/gemini-robotics-er-1.5-preview', 'models/gemini-2.5-computer-use-preview-10-2025', 'models/embedding-001', 'models/text-embedding-004', 'models/gemini-embedding-exp-03-07', 'models/gemini-embedding-exp', 'models/gemini-embedding-001', 'models/aqa', 'models/imagen-3.0-generate-002', 'models/imagen-4.0-generate-preview-06-06', 'models/imagen-4.0-ultra-generate-preview-06-06', 'models/imagen-4.0-generate-001', 'models/imagen-4.0-ultra-generate-001', 'models/imagen-4.0-fast-generate-001', 'models/veo-2.0-generate-001', 'models/veo-3.0-generate-preview', 'models/veo-3.0-fast-generate-preview', 'models/veo-3.0-generate-001', 'models/veo-3.0-fast-generate-001', 'models/veo-3.1-generate-preview', 'models/veo-3.1-fast-generate-preview', 'models/gemini-2.0-flash-live-001', 'models/gemini-live-2.5-flash-preview', 'models/gemini-2.5-flash-live-preview', 'models/gemini-2.5-flash-native-audio-latest', 'models/gemini-2.5-flash-native-audio-preview-09-2025']
+2025-11-04 12:25:46,807 - gemini_processor - INFO - Usando primer modelo disponible: models/embedding-gecko-001
+2025-11-04 12:25:47,147 - gemini_processor - WARNING - Test de conexión falló: 404 models/embedding-gecko-001 is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-04 12:25:47,148 - gemini_processor - INFO - Gemini AI configurado correctamente
+2025-11-04 12:25:47,171 - werkzeug - WARNING -  * Debugger is active!
+2025-11-04 12:25:47,175 - werkzeug - INFO -  * Debugger PIN: 132-864-973
+2025-11-04 12:27:57,335 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\Desktop\\UMG\\ANALISIS DE SISTEMAS II\\Agente_Planificador_Web\\backend\\gemini_processor.py', reloading
+2025-11-04 12:27:57,343 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\Desktop\\UMG\\ANALISIS DE SISTEMAS II\\Agente_Planificador_Web\\backend\\gemini_processor.py', reloading
+2025-11-04 12:28:00,125 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-04 12:28:02,233 - gemini_processor - INFO - Gemini API configurada
+2025-11-04 12:28:02,859 - gemini_processor - INFO - Modelos de generación disponibles: ['models/gemini-2.5-pro-preview-03-25', 'models/gemini-2.5-flash-preview-05-20', 'models/gemini-2.5-flash', 'models/gemini-2.5-flash-lite-preview-06-17', 'models/gemini-2.5-pro-preview-05-06', 'models/gemini-2.5-pro-preview-06-05', 'models/gemini-2.5-pro', 'models/gemini-2.0-flash-exp', 'models/gemini-2.0-flash', 'models/gemini-2.0-flash-001', 'models/gemini-2.0-flash-exp-image-generation', 'models/gemini-2.0-flash-lite-001', 'models/gemini-2.0-flash-lite', 'models/gemini-2.0-flash-preview-image-generation', 'models/gemini-2.0-flash-lite-preview-02-05', 'models/gemini-2.0-flash-lite-preview', 'models/gemini-2.0-pro-exp', 'models/gemini-2.0-pro-exp-02-05', 'models/gemini-exp-1206', 'models/gemini-2.0-flash-thinking-exp-01-21', 'models/gemini-2.0-flash-thinking-exp', 'models/gemini-2.0-flash-thinking-exp-1219', 'models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-flash-latest', 'models/gemini-flash-lite-latest', 'models/gemini-pro-latest', 'models/gemini-2.5-flash-lite', 'models/gemini-2.5-flash-image-preview', 'models/gemini-2.5-flash-image', 'models/gemini-2.5-flash-preview-09-2025', 'models/gemini-2.5-flash-lite-preview-09-2025', 'models/gemini-robotics-er-1.5-preview', 'models/gemini-2.5-computer-use-preview-10-2025']
+2025-11-04 12:28:02,861 - gemini_processor - INFO - Probando modelo: models/gemini-2.0-flash
+2025-11-04 12:28:05,124 - gemini_processor - INFO - Modelo seleccionado: models/gemini-2.0-flash
+2025-11-04 12:28:06,054 - gemini_processor - INFO - Conexión a Gemini verificada
+2025-11-04 12:28:06,137 - werkzeug - WARNING -  * Debugger is active!
+2025-11-04 12:28:06,142 - werkzeug - INFO -  * Debugger PIN: 132-864-973
+2025-11-04 12:29:17,000 - gemini_processor - INFO - Gemini API configurada
+2025-11-04 12:29:17,492 - gemini_processor - INFO - Modelos de generación disponibles: ['models/gemini-2.5-pro-preview-03-25', 'models/gemini-2.5-flash-preview-05-20', 'models/gemini-2.5-flash', 'models/gemini-2.5-flash-lite-preview-06-17', 'models/gemini-2.5-pro-preview-05-06', 'models/gemini-2.5-pro-preview-06-05', 'models/gemini-2.5-pro', 'models/gemini-2.0-flash-exp', 'models/gemini-2.0-flash', 'models/gemini-2.0-flash-001', 'models/gemini-2.0-flash-exp-image-generation', 'models/gemini-2.0-flash-lite-001', 'models/gemini-2.0-flash-lite', 'models/gemini-2.0-flash-preview-image-generation', 'models/gemini-2.0-flash-lite-preview-02-05', 'models/gemini-2.0-flash-lite-preview', 'models/gemini-2.0-pro-exp', 'models/gemini-2.0-pro-exp-02-05', 'models/gemini-exp-1206', 'models/gemini-2.0-flash-thinking-exp-01-21', 'models/gemini-2.0-flash-thinking-exp', 'models/gemini-2.0-flash-thinking-exp-1219', 'models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-flash-latest', 'models/gemini-flash-lite-latest', 'models/gemini-pro-latest', 'models/gemini-2.5-flash-lite', 'models/gemini-2.5-flash-image-preview', 'models/gemini-2.5-flash-image', 'models/gemini-2.5-flash-preview-09-2025', 'models/gemini-2.5-flash-lite-preview-09-2025', 'models/gemini-robotics-er-1.5-preview', 'models/gemini-2.5-computer-use-preview-10-2025']
+2025-11-04 12:29:17,493 - gemini_processor - INFO - Probando modelo: models/gemini-2.0-flash
+2025-11-04 12:29:19,129 - gemini_processor - INFO - Modelo seleccionado: models/gemini-2.0-flash
+2025-11-04 12:29:24,995 - gemini_processor - INFO - Conexión a Gemini verificada
+2025-11-04 12:29:25,020 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.10.3:5000
+2025-11-04 12:29:25,020 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-04 12:29:25,029 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-04 12:29:26,638 - gemini_processor - INFO - Gemini API configurada
+2025-11-04 12:29:27,278 - gemini_processor - INFO - Modelos de generación disponibles: ['models/gemini-2.5-pro-preview-03-25', 'models/gemini-2.5-flash-preview-05-20', 'models/gemini-2.5-flash', 'models/gemini-2.5-flash-lite-preview-06-17', 'models/gemini-2.5-pro-preview-05-06', 'models/gemini-2.5-pro-preview-06-05', 'models/gemini-2.5-pro', 'models/gemini-2.0-flash-exp', 'models/gemini-2.0-flash', 'models/gemini-2.0-flash-001', 'models/gemini-2.0-flash-exp-image-generation', 'models/gemini-2.0-flash-lite-001', 'models/gemini-2.0-flash-lite', 'models/gemini-2.0-flash-preview-image-generation', 'models/gemini-2.0-flash-lite-preview-02-05', 'models/gemini-2.0-flash-lite-preview', 'models/gemini-2.0-pro-exp', 'models/gemini-2.0-pro-exp-02-05', 'models/gemini-exp-1206', 'models/gemini-2.0-flash-thinking-exp-01-21', 'models/gemini-2.0-flash-thinking-exp', 'models/gemini-2.0-flash-thinking-exp-1219', 'models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-flash-latest', 'models/gemini-flash-lite-latest', 'models/gemini-pro-latest', 'models/gemini-2.5-flash-lite', 'models/gemini-2.5-flash-image-preview', 'models/gemini-2.5-flash-image', 'models/gemini-2.5-flash-preview-09-2025', 'models/gemini-2.5-flash-lite-preview-09-2025', 'models/gemini-robotics-er-1.5-preview', 'models/gemini-2.5-computer-use-preview-10-2025']
+2025-11-04 12:29:27,279 - gemini_processor - INFO - Probando modelo: models/gemini-2.0-flash
+2025-11-04 12:29:29,802 - gemini_processor - INFO - Modelo seleccionado: models/gemini-2.0-flash
+2025-11-04 12:29:31,131 - gemini_processor - WARNING - Test de conexión falló: 429 Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.
+2025-11-04 12:29:31,155 - werkzeug - WARNING -  * Debugger is active!
+2025-11-04 12:29:31,157 - werkzeug - INFO -  * Debugger PIN: 132-864-973
+2025-11-04 12:30:05,022 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:30:05] "[36mGET / HTTP/1.1[0m" 304 -
+2025-11-04 12:30:05,266 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:30:05] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-11-04 12:30:05,363 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:30:05] "[36mGET /app.js HTTP/1.1[0m" 304 -
+2025-11-04 12:30:05,380 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:30:05] "GET /api/estado-gemini HTTP/1.1" 200 -
+2025-11-04 12:30:14,557 - root - INFO -  Procesando texto: "Necesito estudiar Biología para el examen del 15 de diciembre. Tengo 2 horas diarias y aprendo mejor viendo diagramas. Los temas son genética y evolución."
+2025-11-04 12:30:14,558 - root - INFO -  Intentando procesar con Gemini...
+2025-11-04 12:30:14,558 - gemini_processor - INFO - Enviando prompt a Gemini...
+2025-11-04 12:30:15,982 - gemini_processor - INFO - Respuesta recibida de Gemini
+2025-11-04 12:30:15,983 - gemini_processor - INFO - Datos extraídos: 9 campos
+2025-11-04 12:30:21,620 - gemini_processor - ERROR - Error generando recomendaciones: 429 Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.
+2025-11-04 12:30:21,626 - root - INFO -  Procesamiento completado. Fuente: gemini_ia, Datos extraídos: 9 campos
+2025-11-04 12:30:21,627 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:30:21] "POST /api/procesar-lenguaje HTTP/1.1" 200 -
+2025-11-04 12:30:21,627 - werkzeug - INFO -  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\\Lib\\_strptime.py', reloading
+2025-11-04 12:30:24,315 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-04 12:30:25,789 - gemini_processor - INFO - Gemini API configurada
+2025-11-04 12:30:26,332 - gemini_processor - INFO - Modelos de generación disponibles: ['models/gemini-2.5-pro-preview-03-25', 'models/gemini-2.5-flash-preview-05-20', 'models/gemini-2.5-flash', 'models/gemini-2.5-flash-lite-preview-06-17', 'models/gemini-2.5-pro-preview-05-06', 'models/gemini-2.5-pro-preview-06-05', 'models/gemini-2.5-pro', 'models/gemini-2.0-flash-exp', 'models/gemini-2.0-flash', 'models/gemini-2.0-flash-001', 'models/gemini-2.0-flash-exp-image-generation', 'models/gemini-2.0-flash-lite-001', 'models/gemini-2.0-flash-lite', 'models/gemini-2.0-flash-preview-image-generation', 'models/gemini-2.0-flash-lite-preview-02-05', 'models/gemini-2.0-flash-lite-preview', 'models/gemini-2.0-pro-exp', 'models/gemini-2.0-pro-exp-02-05', 'models/gemini-exp-1206', 'models/gemini-2.0-flash-thinking-exp-01-21', 'models/gemini-2.0-flash-thinking-exp', 'models/gemini-2.0-flash-thinking-exp-1219', 'models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-flash-latest', 'models/gemini-flash-lite-latest', 'models/gemini-pro-latest', 'models/gemini-2.5-flash-lite', 'models/gemini-2.5-flash-image-preview', 'models/gemini-2.5-flash-image', 'models/gemini-2.5-flash-preview-09-2025', 'models/gemini-2.5-flash-lite-preview-09-2025', 'models/gemini-robotics-er-1.5-preview', 'models/gemini-2.5-computer-use-preview-10-2025']
+2025-11-04 12:30:26,334 - gemini_processor - INFO - Probando modelo: models/gemini-2.0-flash
+2025-11-04 12:30:28,396 - gemini_processor - INFO - Modelo seleccionado: models/gemini-2.0-flash
+2025-11-04 12:30:30,412 - gemini_processor - INFO - Conexión a Gemini verificada
+2025-11-04 12:30:30,430 - werkzeug - WARNING -  * Debugger is active!
+2025-11-04 12:30:30,434 - werkzeug - INFO -  * Debugger PIN: 132-864-973
+2025-11-04 12:33:06,791 - root - INFO -  Generando plan para: Biología - 2025-11-15
+2025-11-04 12:33:08,633 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\werkzeug\\debug\\__init__.py', reloading
+2025-11-04 12:33:08,636 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\werkzeug\\serving.py', reloading
+2025-11-04 12:33:08,645 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:33:08] "POST /api/generar-plan HTTP/1.1" 200 -
+2025-11-04 12:33:11,186 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-04 12:33:12,877 - gemini_processor - INFO - Gemini API configurada
+2025-11-04 12:33:13,827 - gemini_processor - INFO - Modelos de generación disponibles: ['models/gemini-2.5-pro-preview-03-25', 'models/gemini-2.5-flash-preview-05-20', 'models/gemini-2.5-flash', 'models/gemini-2.5-flash-lite-preview-06-17', 'models/gemini-2.5-pro-preview-05-06', 'models/gemini-2.5-pro-preview-06-05', 'models/gemini-2.5-pro', 'models/gemini-2.0-flash-exp', 'models/gemini-2.0-flash', 'models/gemini-2.0-flash-001', 'models/gemini-2.0-flash-exp-image-generation', 'models/gemini-2.0-flash-lite-001', 'models/gemini-2.0-flash-lite', 'models/gemini-2.0-flash-preview-image-generation', 'models/gemini-2.0-flash-lite-preview-02-05', 'models/gemini-2.0-flash-lite-preview', 'models/gemini-2.0-pro-exp', 'models/gemini-2.0-pro-exp-02-05', 'models/gemini-exp-1206', 'models/gemini-2.0-flash-thinking-exp-01-21', 'models/gemini-2.0-flash-thinking-exp', 'models/gemini-2.0-flash-thinking-exp-1219', 'models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-flash-latest', 'models/gemini-flash-lite-latest', 'models/gemini-pro-latest', 'models/gemini-2.5-flash-lite', 'models/gemini-2.5-flash-image-preview', 'models/gemini-2.5-flash-image', 'models/gemini-2.5-flash-preview-09-2025', 'models/gemini-2.5-flash-lite-preview-09-2025', 'models/gemini-robotics-er-1.5-preview', 'models/gemini-2.5-computer-use-preview-10-2025']
+2025-11-04 12:33:13,828 - gemini_processor - INFO - Probando modelo: models/gemini-2.0-flash
+2025-11-04 12:33:15,222 - gemini_processor - INFO - Modelo seleccionado: models/gemini-2.0-flash
+2025-11-04 12:33:20,170 - gemini_processor - INFO - Conexión a Gemini verificada
+2025-11-04 12:33:20,187 - werkzeug - WARNING -  * Debugger is active!
+2025-11-04 12:33:20,193 - werkzeug - INFO -  * Debugger PIN: 132-864-973
+2025-11-04 12:33:20,262 - root - INFO -  Procesando texto: "Necesito estudiar Biología para el examen del 15 de diciembre. Tengo 2 horas diarias y aprendo mejor viendo diagramas. Los temas son genética y evolución."
+2025-11-04 12:33:20,264 - root - INFO -  Intentando procesar con Gemini...
+2025-11-04 12:33:20,265 - gemini_processor - INFO - Enviando prompt a Gemini...
+2025-11-04 12:33:21,565 - gemini_processor - INFO - Respuesta recibida de Gemini
+2025-11-04 12:33:21,567 - gemini_processor - INFO - Datos extraídos: 9 campos
+2025-11-04 12:33:38,634 - root - INFO -  Procesamiento completado. Fuente: gemini_ia, Datos extraídos: 9 campos
+2025-11-04 12:33:38,635 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:33:38] "POST /api/procesar-lenguaje HTTP/1.1" 200 -
+2025-11-04 12:38:18,908 - root - INFO -  Procesando texto: "Necesito estudiar Biología para el examen del 15 de noviembre. Tengo 2 horas diarias y aprendo mejor viendo diagramas. Los temas son genética y evolución."
+2025-11-04 12:38:18,909 - root - INFO -  Intentando procesar con Gemini...
+2025-11-04 12:38:18,909 - gemini_processor - INFO - Enviando prompt a Gemini...
+2025-11-04 12:38:20,398 - gemini_processor - INFO - Respuesta recibida de Gemini
+2025-11-04 12:38:20,399 - gemini_processor - INFO - Datos extraídos: 9 campos
+2025-11-04 12:38:22,285 - root - INFO -  Procesamiento completado. Fuente: gemini_ia, Datos extraídos: 9 campos
+2025-11-04 12:38:22,285 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:38:22] "POST /api/procesar-lenguaje HTTP/1.1" 200 -
+2025-11-04 12:41:10,944 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\Desktop\\UMG\\ANALISIS DE SISTEMAS II\\Agente_Planificador_Web\\backend\\procesador_lenguaje.py', reloading
+2025-11-04 12:41:10,953 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\Desktop\\UMG\\ANALISIS DE SISTEMAS II\\Agente_Planificador_Web\\backend\\procesador_lenguaje.py', reloading
+2025-11-04 12:41:14,151 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-04 12:41:15,391 - gemini_processor - INFO - Gemini API configurada
+2025-11-04 12:41:15,945 - gemini_processor - INFO - Modelos de generación disponibles: ['models/gemini-2.5-pro-preview-03-25', 'models/gemini-2.5-flash-preview-05-20', 'models/gemini-2.5-flash', 'models/gemini-2.5-flash-lite-preview-06-17', 'models/gemini-2.5-pro-preview-05-06', 'models/gemini-2.5-pro-preview-06-05', 'models/gemini-2.5-pro', 'models/gemini-2.0-flash-exp', 'models/gemini-2.0-flash', 'models/gemini-2.0-flash-001', 'models/gemini-2.0-flash-exp-image-generation', 'models/gemini-2.0-flash-lite-001', 'models/gemini-2.0-flash-lite', 'models/gemini-2.0-flash-preview-image-generation', 'models/gemini-2.0-flash-lite-preview-02-05', 'models/gemini-2.0-flash-lite-preview', 'models/gemini-2.0-pro-exp', 'models/gemini-2.0-pro-exp-02-05', 'models/gemini-exp-1206', 'models/gemini-2.0-flash-thinking-exp-01-21', 'models/gemini-2.0-flash-thinking-exp', 'models/gemini-2.0-flash-thinking-exp-1219', 'models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-flash-latest', 'models/gemini-flash-lite-latest', 'models/gemini-pro-latest', 'models/gemini-2.5-flash-lite', 'models/gemini-2.5-flash-image-preview', 'models/gemini-2.5-flash-image', 'models/gemini-2.5-flash-preview-09-2025', 'models/gemini-2.5-flash-lite-preview-09-2025', 'models/gemini-robotics-er-1.5-preview', 'models/gemini-2.5-computer-use-preview-10-2025']
+2025-11-04 12:41:15,945 - gemini_processor - INFO - Probando modelo: models/gemini-2.0-flash
+2025-11-04 12:41:17,594 - gemini_processor - INFO - Modelo seleccionado: models/gemini-2.0-flash
+2025-11-04 12:41:18,375 - gemini_processor - INFO - Conexión a Gemini verificada
+2025-11-04 12:41:18,387 - werkzeug - WARNING -  * Debugger is active!
+2025-11-04 12:41:18,390 - werkzeug - INFO -  * Debugger PIN: 132-864-973
+2025-11-04 12:41:21,087 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\Desktop\\UMG\\ANALISIS DE SISTEMAS II\\Agente_Planificador_Web\\backend\\gemini_prompts.py', reloading
+2025-11-04 12:41:23,667 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-04 12:41:24,762 - gemini_processor - INFO - Gemini API configurada
+2025-11-04 12:41:25,328 - gemini_processor - INFO - Modelos de generación disponibles: ['models/gemini-2.5-pro-preview-03-25', 'models/gemini-2.5-flash-preview-05-20', 'models/gemini-2.5-flash', 'models/gemini-2.5-flash-lite-preview-06-17', 'models/gemini-2.5-pro-preview-05-06', 'models/gemini-2.5-pro-preview-06-05', 'models/gemini-2.5-pro', 'models/gemini-2.0-flash-exp', 'models/gemini-2.0-flash', 'models/gemini-2.0-flash-001', 'models/gemini-2.0-flash-exp-image-generation', 'models/gemini-2.0-flash-lite-001', 'models/gemini-2.0-flash-lite', 'models/gemini-2.0-flash-preview-image-generation', 'models/gemini-2.0-flash-lite-preview-02-05', 'models/gemini-2.0-flash-lite-preview', 'models/gemini-2.0-pro-exp', 'models/gemini-2.0-pro-exp-02-05', 'models/gemini-exp-1206', 'models/gemini-2.0-flash-thinking-exp-01-21', 'models/gemini-2.0-flash-thinking-exp', 'models/gemini-2.0-flash-thinking-exp-1219', 'models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-flash-latest', 'models/gemini-flash-lite-latest', 'models/gemini-pro-latest', 'models/gemini-2.5-flash-lite', 'models/gemini-2.5-flash-image-preview', 'models/gemini-2.5-flash-image', 'models/gemini-2.5-flash-preview-09-2025', 'models/gemini-2.5-flash-lite-preview-09-2025', 'models/gemini-robotics-er-1.5-preview', 'models/gemini-2.5-computer-use-preview-10-2025']
+2025-11-04 12:41:25,331 - gemini_processor - INFO - Probando modelo: models/gemini-2.0-flash
+2025-11-04 12:41:27,185 - gemini_processor - INFO - Modelo seleccionado: models/gemini-2.0-flash
+2025-11-04 12:41:28,004 - gemini_processor - INFO - Conexión a Gemini verificada
+2025-11-04 12:41:28,032 - werkzeug - WARNING -  * Debugger is active!
+2025-11-04 12:41:28,035 - werkzeug - INFO -  * Debugger PIN: 132-864-973
+2025-11-04 12:43:33,261 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\Desktop\\UMG\\ANALISIS DE SISTEMAS II\\Agente_Planificador_Web\\backend\\gemini_prompts.py', reloading
+2025-11-04 12:43:33,261 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\Desktop\\UMG\\ANALISIS DE SISTEMAS II\\Agente_Planificador_Web\\backend\\gemini_prompts.py', reloading
+2025-11-04 12:43:36,209 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-04 12:43:37,426 - werkzeug - WARNING -  * Debugger is active!
+2025-11-04 12:43:37,428 - werkzeug - INFO -  * Debugger PIN: 132-864-973
+2025-11-04 12:43:59,266 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\Desktop\\UMG\\ANALISIS DE SISTEMAS II\\Agente_Planificador_Web\\backend\\gemini_prompts.py', reloading
+2025-11-04 12:43:59,267 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\Desktop\\UMG\\ANALISIS DE SISTEMAS II\\Agente_Planificador_Web\\backend\\gemini_prompts.py', reloading
+2025-11-04 12:44:00,240 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-04 12:44:01,471 - gemini_processor - INFO - Gemini API configurada
+2025-11-04 12:44:01,981 - gemini_processor - INFO - Modelos de generación disponibles: ['models/gemini-2.5-pro-preview-03-25', 'models/gemini-2.5-flash-preview-05-20', 'models/gemini-2.5-flash', 'models/gemini-2.5-flash-lite-preview-06-17', 'models/gemini-2.5-pro-preview-05-06', 'models/gemini-2.5-pro-preview-06-05', 'models/gemini-2.5-pro', 'models/gemini-2.0-flash-exp', 'models/gemini-2.0-flash', 'models/gemini-2.0-flash-001', 'models/gemini-2.0-flash-exp-image-generation', 'models/gemini-2.0-flash-lite-001', 'models/gemini-2.0-flash-lite', 'models/gemini-2.0-flash-preview-image-generation', 'models/gemini-2.0-flash-lite-preview-02-05', 'models/gemini-2.0-flash-lite-preview', 'models/gemini-2.0-pro-exp', 'models/gemini-2.0-pro-exp-02-05', 'models/gemini-exp-1206', 'models/gemini-2.0-flash-thinking-exp-01-21', 'models/gemini-2.0-flash-thinking-exp', 'models/gemini-2.0-flash-thinking-exp-1219', 'models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-flash-latest', 'models/gemini-flash-lite-latest', 'models/gemini-pro-latest', 'models/gemini-2.5-flash-lite', 'models/gemini-2.5-flash-image-preview', 'models/gemini-2.5-flash-image', 'models/gemini-2.5-flash-preview-09-2025', 'models/gemini-2.5-flash-lite-preview-09-2025', 'models/gemini-robotics-er-1.5-preview', 'models/gemini-2.5-computer-use-preview-10-2025']
+2025-11-04 12:44:01,981 - gemini_processor - INFO - Probando modelo: models/gemini-2.0-flash
+2025-11-04 12:44:03,912 - gemini_processor - INFO - Modelo seleccionado: models/gemini-2.0-flash
+2025-11-04 12:44:04,563 - gemini_processor - INFO - Conexión a Gemini verificada
+2025-11-04 12:44:04,579 - werkzeug - WARNING -  * Debugger is active!
+2025-11-04 12:44:04,582 - werkzeug - INFO -  * Debugger PIN: 132-864-973
+2025-11-04 12:44:15,881 - gemini_processor - INFO - Gemini API configurada
+2025-11-04 12:44:16,730 - gemini_processor - INFO - Modelos de generación disponibles: ['models/gemini-2.5-pro-preview-03-25', 'models/gemini-2.5-flash-preview-05-20', 'models/gemini-2.5-flash', 'models/gemini-2.5-flash-lite-preview-06-17', 'models/gemini-2.5-pro-preview-05-06', 'models/gemini-2.5-pro-preview-06-05', 'models/gemini-2.5-pro', 'models/gemini-2.0-flash-exp', 'models/gemini-2.0-flash', 'models/gemini-2.0-flash-001', 'models/gemini-2.0-flash-exp-image-generation', 'models/gemini-2.0-flash-lite-001', 'models/gemini-2.0-flash-lite', 'models/gemini-2.0-flash-preview-image-generation', 'models/gemini-2.0-flash-lite-preview-02-05', 'models/gemini-2.0-flash-lite-preview', 'models/gemini-2.0-pro-exp', 'models/gemini-2.0-pro-exp-02-05', 'models/gemini-exp-1206', 'models/gemini-2.0-flash-thinking-exp-01-21', 'models/gemini-2.0-flash-thinking-exp', 'models/gemini-2.0-flash-thinking-exp-1219', 'models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-flash-latest', 'models/gemini-flash-lite-latest', 'models/gemini-pro-latest', 'models/gemini-2.5-flash-lite', 'models/gemini-2.5-flash-image-preview', 'models/gemini-2.5-flash-image', 'models/gemini-2.5-flash-preview-09-2025', 'models/gemini-2.5-flash-lite-preview-09-2025', 'models/gemini-robotics-er-1.5-preview', 'models/gemini-2.5-computer-use-preview-10-2025']
+2025-11-04 12:44:16,730 - gemini_processor - INFO - Probando modelo: models/gemini-2.0-flash
+2025-11-04 12:44:18,238 - gemini_processor - INFO - Modelo seleccionado: models/gemini-2.0-flash
+2025-11-04 12:44:18,872 - gemini_processor - INFO - Conexión a Gemini verificada
+2025-11-04 12:44:18,899 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.10.3:5000
+2025-11-04 12:44:18,899 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-04 12:44:18,905 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-04 12:44:19,920 - gemini_processor - INFO - Gemini API configurada
+2025-11-04 12:44:20,481 - gemini_processor - INFO - Modelos de generación disponibles: ['models/gemini-2.5-pro-preview-03-25', 'models/gemini-2.5-flash-preview-05-20', 'models/gemini-2.5-flash', 'models/gemini-2.5-flash-lite-preview-06-17', 'models/gemini-2.5-pro-preview-05-06', 'models/gemini-2.5-pro-preview-06-05', 'models/gemini-2.5-pro', 'models/gemini-2.0-flash-exp', 'models/gemini-2.0-flash', 'models/gemini-2.0-flash-001', 'models/gemini-2.0-flash-exp-image-generation', 'models/gemini-2.0-flash-lite-001', 'models/gemini-2.0-flash-lite', 'models/gemini-2.0-flash-preview-image-generation', 'models/gemini-2.0-flash-lite-preview-02-05', 'models/gemini-2.0-flash-lite-preview', 'models/gemini-2.0-pro-exp', 'models/gemini-2.0-pro-exp-02-05', 'models/gemini-exp-1206', 'models/gemini-2.0-flash-thinking-exp-01-21', 'models/gemini-2.0-flash-thinking-exp', 'models/gemini-2.0-flash-thinking-exp-1219', 'models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-flash-latest', 'models/gemini-flash-lite-latest', 'models/gemini-pro-latest', 'models/gemini-2.5-flash-lite', 'models/gemini-2.5-flash-image-preview', 'models/gemini-2.5-flash-image', 'models/gemini-2.5-flash-preview-09-2025', 'models/gemini-2.5-flash-lite-preview-09-2025', 'models/gemini-robotics-er-1.5-preview', 'models/gemini-2.5-computer-use-preview-10-2025']
+2025-11-04 12:44:20,482 - gemini_processor - INFO - Probando modelo: models/gemini-2.0-flash
+2025-11-04 12:44:21,267 - gemini_processor - INFO - Modelo seleccionado: models/gemini-2.0-flash
+2025-11-04 12:44:21,803 - gemini_processor - INFO - Conexión a Gemini verificada
+2025-11-04 12:44:21,827 - werkzeug - WARNING -  * Debugger is active!
+2025-11-04 12:44:21,829 - werkzeug - INFO -  * Debugger PIN: 132-864-973
+2025-11-04 12:45:04,624 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:45:04] "[36mGET / HTTP/1.1[0m" 304 -
+2025-11-04 12:45:04,872 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:45:04] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-11-04 12:45:04,963 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:45:04] "[36mGET /app.js HTTP/1.1[0m" 304 -
+2025-11-04 12:45:04,967 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:45:04] "GET /api/estado-gemini HTTP/1.1" 200 -
+2025-11-04 12:45:33,839 - root - INFO -  Procesando texto: "Necesito estudiar Biología para el examen del 15 de diciembre. Tengo 2 horas diarias y aprendo mejor viendo diagramas. Los temas son genética y evolución."
+2025-11-04 12:45:33,840 - root - INFO -  Intentando procesar con Gemini...
+2025-11-04 12:45:33,840 - gemini_processor - INFO - Enviando prompt a Gemini...
+2025-11-04 12:45:36,292 - gemini_processor - INFO - Respuesta recibida de Gemini
+2025-11-04 12:45:36,295 - gemini_processor - INFO - Datos extraídos: 9 campos
+2025-11-04 12:45:38,195 - root - INFO -  Procesamiento completado. Fuente: gemini_ia, Datos extraídos: 9 campos
+2025-11-04 12:45:38,196 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:45:38] "POST /api/procesar-lenguaje HTTP/1.1" 200 -
+2025-11-04 12:45:46,038 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\Desktop\\UMG\\ANALISIS DE SISTEMAS II\\Agente_Planificador_Web\\backend\\gemini_prompts.py', reloading
+2025-11-04 12:45:46,043 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\Desktop\\UMG\\ANALISIS DE SISTEMAS II\\Agente_Planificador_Web\\backend\\gemini_prompts.py', reloading
+2025-11-04 12:45:46,044 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\Desktop\\UMG\\ANALISIS DE SISTEMAS II\\Agente_Planificador_Web\\backend\\gemini_prompts.py', reloading
+2025-11-04 12:45:48,927 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-04 12:45:50,067 - gemini_processor - INFO - Gemini API configurada
+2025-11-04 12:45:50,579 - gemini_processor - INFO - Modelos de generación disponibles: ['models/gemini-2.5-pro-preview-03-25', 'models/gemini-2.5-flash-preview-05-20', 'models/gemini-2.5-flash', 'models/gemini-2.5-flash-lite-preview-06-17', 'models/gemini-2.5-pro-preview-05-06', 'models/gemini-2.5-pro-preview-06-05', 'models/gemini-2.5-pro', 'models/gemini-2.0-flash-exp', 'models/gemini-2.0-flash', 'models/gemini-2.0-flash-001', 'models/gemini-2.0-flash-exp-image-generation', 'models/gemini-2.0-flash-lite-001', 'models/gemini-2.0-flash-lite', 'models/gemini-2.0-flash-preview-image-generation', 'models/gemini-2.0-flash-lite-preview-02-05', 'models/gemini-2.0-flash-lite-preview', 'models/gemini-2.0-pro-exp', 'models/gemini-2.0-pro-exp-02-05', 'models/gemini-exp-1206', 'models/gemini-2.0-flash-thinking-exp-01-21', 'models/gemini-2.0-flash-thinking-exp', 'models/gemini-2.0-flash-thinking-exp-1219', 'models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-flash-latest', 'models/gemini-flash-lite-latest', 'models/gemini-pro-latest', 'models/gemini-2.5-flash-lite', 'models/gemini-2.5-flash-image-preview', 'models/gemini-2.5-flash-image', 'models/gemini-2.5-flash-preview-09-2025', 'models/gemini-2.5-flash-lite-preview-09-2025', 'models/gemini-robotics-er-1.5-preview', 'models/gemini-2.5-computer-use-preview-10-2025']
+2025-11-04 12:45:50,579 - gemini_processor - INFO - Probando modelo: models/gemini-2.0-flash
+2025-11-04 12:45:52,456 - gemini_processor - INFO - Modelo seleccionado: models/gemini-2.0-flash
+2025-11-04 12:45:53,132 - gemini_processor - INFO - Conexión a Gemini verificada
+2025-11-04 12:45:53,145 - werkzeug - WARNING -  * Debugger is active!
+2025-11-04 12:45:53,147 - werkzeug - INFO -  * Debugger PIN: 132-864-973
+2025-11-04 12:46:02,378 - root - INFO -  Procesando texto: "Necesito estudiar Biología para el examen del 15 de diciembre. Tengo 2 horas diarias y aprendo mejor viendo diagramas. Los temas son genética y evolución."
+2025-11-04 12:46:02,378 - root - INFO -  Intentando procesar con Gemini...
+2025-11-04 12:46:02,378 - gemini_processor - INFO - Enviando prompt a Gemini...
+2025-11-04 12:46:04,206 - gemini_processor - INFO - Respuesta recibida de Gemini
+2025-11-04 12:46:04,209 - gemini_processor - INFO - Datos extraídos: 9 campos
+2025-11-04 12:46:06,174 - root - INFO -  Procesamiento completado. Fuente: gemini_ia, Datos extraídos: 9 campos
+2025-11-04 12:46:06,176 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:46:06] "POST /api/procesar-lenguaje HTTP/1.1" 200 -
+2025-11-04 12:47:10,325 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\Desktop\\UMG\\ANALISIS DE SISTEMAS II\\Agente_Planificador_Web\\backend\\gemini_prompts.py', reloading
+2025-11-04 12:47:10,325 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Dennis\\Desktop\\UMG\\ANALISIS DE SISTEMAS II\\Agente_Planificador_Web\\backend\\gemini_prompts.py', reloading
+2025-11-04 12:47:12,544 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-04 12:47:13,770 - gemini_processor - INFO - Gemini API configurada
+2025-11-04 12:47:14,407 - gemini_processor - INFO - Modelos de generación disponibles: ['models/gemini-2.5-pro-preview-03-25', 'models/gemini-2.5-flash-preview-05-20', 'models/gemini-2.5-flash', 'models/gemini-2.5-flash-lite-preview-06-17', 'models/gemini-2.5-pro-preview-05-06', 'models/gemini-2.5-pro-preview-06-05', 'models/gemini-2.5-pro', 'models/gemini-2.0-flash-exp', 'models/gemini-2.0-flash', 'models/gemini-2.0-flash-001', 'models/gemini-2.0-flash-exp-image-generation', 'models/gemini-2.0-flash-lite-001', 'models/gemini-2.0-flash-lite', 'models/gemini-2.0-flash-preview-image-generation', 'models/gemini-2.0-flash-lite-preview-02-05', 'models/gemini-2.0-flash-lite-preview', 'models/gemini-2.0-pro-exp', 'models/gemini-2.0-pro-exp-02-05', 'models/gemini-exp-1206', 'models/gemini-2.0-flash-thinking-exp-01-21', 'models/gemini-2.0-flash-thinking-exp', 'models/gemini-2.0-flash-thinking-exp-1219', 'models/gemini-2.5-flash-preview-tts', 'models/gemini-2.5-pro-preview-tts', 'models/gemini-flash-latest', 'models/gemini-flash-lite-latest', 'models/gemini-pro-latest', 'models/gemini-2.5-flash-lite', 'models/gemini-2.5-flash-image-preview', 'models/gemini-2.5-flash-image', 'models/gemini-2.5-flash-preview-09-2025', 'models/gemini-2.5-flash-lite-preview-09-2025', 'models/gemini-robotics-er-1.5-preview', 'models/gemini-2.5-computer-use-preview-10-2025']
+2025-11-04 12:47:14,408 - gemini_processor - INFO - Probando modelo: models/gemini-2.0-flash
+2025-11-04 12:47:17,305 - gemini_processor - INFO - Modelo seleccionado: models/gemini-2.0-flash
+2025-11-04 12:47:26,418 - gemini_processor - INFO - Conexión a Gemini verificada
+2025-11-04 12:47:26,528 - werkzeug - WARNING -  * Debugger is active!
+2025-11-04 12:47:26,535 - werkzeug - INFO -  * Debugger PIN: 132-864-973
+2025-11-04 12:47:26,673 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:47:26] "[36mGET / HTTP/1.1[0m" 304 -
+2025-11-04 12:47:26,701 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:47:26] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-11-04 12:47:27,019 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:47:27] "[36mGET /app.js HTTP/1.1[0m" 304 -
+2025-11-04 12:47:27,340 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:47:27] "GET /api/estado-gemini HTTP/1.1" 200 -
+2025-11-04 12:47:47,158 - root - INFO -  Procesando texto: "Necesito estudiar Biología para el examen del 15 de diciembre. Tengo 2 horas diarias y aprendo mejor viendo diagramas. Los temas son genética y evolución."
+2025-11-04 12:47:47,159 - root - INFO -  Intentando procesar con Gemini...
+2025-11-04 12:47:47,164 - gemini_processor - INFO - Enviando prompt a Gemini...
+2025-11-04 12:47:48,449 - gemini_processor - INFO - Respuesta recibida de Gemini
+2025-11-04 12:47:48,452 - gemini_processor - INFO - Datos extraídos: 9 campos
+2025-11-04 12:47:54,628 - root - INFO -  Procesamiento completado. Fuente: gemini_ia, Datos extraídos: 9 campos
+2025-11-04 12:47:54,636 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:47:54] "POST /api/procesar-lenguaje HTTP/1.1" 200 -
+2025-11-04 12:48:29,662 - root - INFO -  Procesando texto: "Tengo examen de Matemáticas el 20 de enero. Solo tengo 1 hora diaria."
+2025-11-04 12:48:29,667 - root - INFO -  Intentando procesar con Gemini...
+2025-11-04 12:48:29,668 - gemini_processor - INFO - Enviando prompt a Gemini...
+2025-11-04 12:48:30,775 - gemini_processor - INFO - Respuesta recibida de Gemini
+2025-11-04 12:48:30,776 - gemini_processor - INFO - Datos extraídos: 9 campos
+2025-11-04 12:48:38,645 - gemini_processor - ERROR - Error analizando estilo aprendizaje: 429 Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.
+2025-11-04 12:48:42,720 - gemini_processor - ERROR - Error generando recomendaciones: 429 Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.
+2025-11-04 12:48:42,720 - root - INFO -  Procesamiento completado. Fuente: gemini_ia, Datos extraídos: 9 campos
+2025-11-04 12:48:42,721 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:48:42] "POST /api/procesar-lenguaje HTTP/1.1" 200 -
+2025-11-04 12:50:28,444 - root - INFO -  Procesando texto: Tengo un examen el 8 de noviembre de este año, el examen es de Matematicas y tengo 2 horas diarias para estudiar
+2025-11-04 12:50:28,444 - root - INFO -  Intentando procesar con Gemini...
+2025-11-04 12:50:28,445 - gemini_processor - INFO - Enviando prompt a Gemini...
+2025-11-04 12:50:36,690 - gemini_processor - INFO - Respuesta recibida de Gemini
+2025-11-04 12:50:36,690 - gemini_processor - INFO - Datos extraídos: 9 campos
+2025-11-04 12:50:47,919 - gemini_processor - ERROR - Error generando recomendaciones: 429 Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.
+2025-11-04 12:50:47,919 - root - INFO -  Procesamiento completado. Fuente: gemini_ia, Datos extraídos: 9 campos
+2025-11-04 12:50:47,920 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:50:47] "POST /api/procesar-lenguaje HTTP/1.1" 200 -
+2025-11-04 12:51:16,037 - root - INFO -  Procesando texto: Tengo un examen el 8 de noviembre de este año, el examen es de Matematicas y tengo 2 horas diarias para estudiar. Los temas son limites y derivadas
+2025-11-04 12:51:16,037 - root - INFO -  Intentando procesar con Gemini...
+2025-11-04 12:51:16,037 - gemini_processor - INFO - Enviando prompt a Gemini...
+2025-11-04 12:51:22,958 - gemini_processor - INFO - Respuesta recibida de Gemini
+2025-11-04 12:51:22,959 - gemini_processor - INFO - Datos extraídos: 9 campos
+2025-11-04 12:51:37,399 - root - INFO -  Procesamiento completado. Fuente: gemini_ia, Datos extraídos: 9 campos
+2025-11-04 12:51:37,400 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:51:37] "POST /api/procesar-lenguaje HTTP/1.1" 200 -
+2025-11-04 12:51:56,147 - root - INFO -  Generando plan para: Matematicas - 2025-11-08
+2025-11-04 12:52:01,007 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:52:01] "POST /api/generar-plan HTTP/1.1" 200 -
+2025-11-04 12:52:16,060 - root - INFO -  Procesando texto: Tengo un examen el 8 de noviembre de este año 2025, el examen es de Matematicas y tengo 2 horas diarias para estudiar. Los temas son limites y derivadas
+2025-11-04 12:52:16,060 - root - INFO -  Intentando procesar con Gemini...
+2025-11-04 12:52:16,061 - gemini_processor - INFO - Enviando prompt a Gemini...
+2025-11-04 12:52:17,284 - gemini_processor - INFO - Respuesta recibida de Gemini
+2025-11-04 12:52:17,286 - gemini_processor - INFO - Datos extraídos: 9 campos
+2025-11-04 12:52:20,198 - root - INFO -  Procesamiento completado. Fuente: gemini_ia, Datos extraídos: 9 campos
+2025-11-04 12:52:20,199 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:52:20] "POST /api/procesar-lenguaje HTTP/1.1" 200 -
+2025-11-04 12:52:33,579 - root - INFO -  Procesando texto: Tengo un examen el 10 de noviembre de este año 2025, el examen es de Matematicas y tengo 2 horas diarias para estudiar. Los temas son limites y derivadas
+2025-11-04 12:52:33,579 - root - INFO -  Intentando procesar con Gemini...
+2025-11-04 12:52:33,579 - gemini_processor - INFO - Enviando prompt a Gemini...
+2025-11-04 12:52:34,960 - gemini_processor - INFO - Respuesta recibida de Gemini
+2025-11-04 12:52:34,969 - gemini_processor - INFO - Datos extraídos: 9 campos
+2025-11-04 12:52:38,931 - root - INFO -  Procesamiento completado. Fuente: gemini_ia, Datos extraídos: 9 campos
+2025-11-04 12:52:38,933 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:52:38] "POST /api/procesar-lenguaje HTTP/1.1" 200 -
+2025-11-04 12:53:09,056 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:53:09] "[36mGET / HTTP/1.1[0m" 304 -
+2025-11-04 12:53:09,402 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:53:09] "[36mGET /app.js HTTP/1.1[0m" 304 -
+2025-11-04 12:53:09,405 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:53:09] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-11-04 12:53:09,660 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:53:09] "GET /api/estado-gemini HTTP/1.1" 200 -
+2025-11-04 12:53:14,624 - root - INFO -  Procesando texto: Tengo un examen el 10 de noviembre de este año 2025, el examen es de Matematicas y tengo 2 horas diarias para estudiar. Los temas son limites y derivadas
+2025-11-04 12:53:14,625 - root - INFO -  Intentando procesar con Gemini...
+2025-11-04 12:53:14,625 - gemini_processor - INFO - Enviando prompt a Gemini...
+2025-11-04 12:53:16,965 - gemini_processor - INFO - Respuesta recibida de Gemini
+2025-11-04 12:53:16,967 - gemini_processor - INFO - Datos extraídos: 9 campos
+2025-11-04 12:53:18,800 - root - INFO -  Procesamiento completado. Fuente: gemini_ia, Datos extraídos: 9 campos
+2025-11-04 12:53:18,803 - werkzeug - INFO - 127.0.0.1 - - [04/Nov/2025 12:53:18] "POST /api/procesar-lenguaje HTTP/1.1" 200 -

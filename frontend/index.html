@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🤖 Agente Planificador de Estudio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>🎓 Agente Planificador de Estudio</h1>
+            <p class="subtitle">Este agente de IA observa tus condiciones, razona con reglas y actúa generando un plan real adaptado a tu tiempo y dificultad.</p>
+        </header>
+
+       
+        <div class="main-content">
+            <!-- Left Panel - Inputs -->
+            <div class="input-panel">
+                <!-- Lenguaje Natural -->
+                <div class="input-section">
+                    <h3>💬 Describe tu necesidad en lenguaje natural</h3>
+                    <textarea 
+                        id="inputLenguajeNatural" 
+                        placeholder="Ej: 'Necesito estudiar Álgebra para el examen del 20 de octubre, tengo 2 horas diarias y el tema es difícil. Quiero enfocarme en ecuaciones lineales y sistemas de ecuaciones.'"
+                        rows="4"
+                    ></textarea>
+                    <button onclick="procesarLenguajeNatural()" class="btn-primary">
+                        🚀 Generar Plan desde Texto
+                    </button>
+                </div>
+
+                <!-- Separador -->
+                <div class="separator">
+                    <span></span>
+                </div>
+
+                <!-- Formulario Tradicional -->
+                <div class="input-section">
+                    <h3>📋 Datos del Estudio</h3>
+                    
+                    <div class="form-group">
+                        <label for="inputMateria">Materia / Tema *</label>
+                        <input type="text" id="inputMateria" placeholder="Álgebra y Ecuaciones" value="Álgebra y Ecuaciones">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="inputFechaExamen">Fecha de examen *</label>
+                            <input type="date" id="inputFechaExamen">
+                        </div>
+                        <div class="form-group">
+                            <label for="inputHoraInicio">Hora inicio estudio</label>
+                            <input type="time" id="inputHoraInicio" value="18:00">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="selectDificultad">Dificultad</label>
+                            <select id="selectDificultad">
+                                <option value="1">Fácil 🟢</option>
+                                <option value="2" selected>Medio 🟡</option>
+                                <option value="3">Difícil 🔴</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="selectEnergia">Nivel de energía</label>
+                            <select id="selectEnergia">
+                                <option value="1">Baja 😴</option>
+                                <option value="2" selected>Media 😐</option>
+                                <option value="3">Alta 🚀</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="inputTiempoDiario">Tiempo diario (horas) *</label>
+                        <input type="number" id="inputTiempoDiario" min="1" max="8" value="2" step="0.5">
+                    </div>
+
+                 
+                    <div class="form-group">
+                        <div class="topics-header">
+                            <label><strong>🎯 Temas y Prioridades</strong></label>
+                            <button type="button" onclick="agregarTema()" class="btn-small">+ Agregar</button>
+                        </div>
+                        <div class="help">«Peso» = prioridad (1 = normal, 2 = importante, 3 = muy importante)</div>
+                        <div id="listaTemas" class="topics-list">
+                            <!-- Temas se generan dinámicamente -->
+                        </div>
+                    </div>
+
+                    <button onclick="generarPlanDesdeFormulario()" class="btn-secondary">
+                        📅 Generar Plan desde Formulario
+                    </button>
+                </div>
+            </div>
+
+            
+            <div class="result-panel">
+                <!-- Razonamiento del Agente -->
+                <div class="reasoning-panel">
+                    <div class="reasoning-header" onclick="toggleReasoning()">
+                        <h3>🤔 Razonamiento del Agente</h3>
+                        <span class="toggle-icon">▼</span>
+                    </div>
+                    <div id="contenidoRazonamiento" class="reasoning-content">
+                        <div id="razonamientoAgente" class="reasoning-box">
+                            <p>El agente analizará tu situación y generará un plan personalizado...</p>
+                        </div>
+                        
+                      
+                        <div id="kpisContainer" class="kpi-grid" style="display: none;">
+                            <div class="kpi">
+                                <div class="title">Horas totales</div>
+                                <div class="value" id="kpiHoras">-</div>
+                            </div>
+                            <div class="kpi">
+                                <div class="title">Bloques totales</div>
+                                <div class="value" id="kpiBloques">-</div>
+                            </div>
+                            <div class="kpi">
+                                <div class="title">Días de estudio</div>
+                                <div class="value" id="kpiDias">-</div>
+                            </div>
+                            <div class="kpi">
+                                <div class="title">Viabilidad</div>
+                                <div class="value" id="kpiViabilidad">-</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Panel de Herramientas -->
+                <div class="tools-panel">
+                    <div class="tools-header" onclick="toggleTools()">
+                        <h3>🔧 Herramientas de Estudio</h3>
+                        <span class="toggle-icon">▼</span>
+                    </div>
+                    <div id="contenidoHerramientas" class="tools-content" style="display: none;">
+                        <div class="tools-grid">
+                            <div class="tool-category">
+                                <h4>📝 Organización</h4>
+                                <a href="https://www.notion.so" target="_blank" class="tool-link">
+                                    <strong>Notion</strong>
+                                    <small>Organiza apuntes y tareas</small>
+                                </a>
+                                <a href="https://obsidian.md" target="_blank" class="tool-link">
+                                    <strong>Obsidian</strong>
+                                    <small>Apuntes con Markdown y grafos</small>
+                                </a>
+                                <a href="https://keep.google.com" target="_blank" class="tool-link">
+                                    <strong>Google Keep</strong>
+                                    <small>Notas rápidas y listas</small>
+                                </a>
+                            </div>
+                            <div class="tool-category">
+                                <h4>⏰ Productividad</h4>
+                                <a href="https://apps.ankiweb.net" target="_blank" class="tool-link">
+                                    <strong>Anki</strong>
+                                    <small>Flashcards con repetición espaciada</small>
+                                </a>
+                                <a href="https://quizlet.com" target="_blank" class="tool-link">
+                                    <strong>Quizlet</strong>
+                                    <small>Tarjetas y juegos de aprendizaje</small>
+                                </a>
+                                <a href="https://pomofocus.io" target="_blank" class="tool-link">
+                                    <strong>Pomofocus</strong>
+                                    <small>Temporizador Pomodoro</small>
+                                </a>
+                            </div>
+                            <div class="tool-category">
+                                <h4>💻 Programación</h4>
+                                <a href="https://www.freecodecamp.org" target="_blank" class="tool-link">
+                                    <strong>freeCodeCamp</strong>
+                                    <small>Cursos y retos de programación</small>
+                                </a>
+                                <a href="https://leetcode.com" target="_blank" class="tool-link">
+                                    <strong>LeetCode</strong>
+                                    <small>Problemas de codificación</small>
+                                </a>
+                                <a href="https://excalidraw.com" target="_blank" class="tool-link">
+                                    <strong>Excalidraw</strong>
+                                    <small>Diagramas y esquemas libres</small>
+                                </a>
+                            </div>
+                            <div class="tool-category">
+                                <h4>📊 Matemáticas</h4>
+                                <a href="https://es.khanacademy.org" target="_blank" class="tool-link">
+                                    <strong>Khan Academy</strong>
+                                    <small>Cursos y práctica interactiva</small>
+                                </a>
+                                <a href="https://www.geogebra.org" target="_blank" class="tool-link">
+                                    <strong>GeoGebra</strong>
+                                    <small>Gráficas y geometría interactiva</small>
+                                </a>
+                                <a href="https://www.desmos.com" target="_blank" class="tool-link">
+                                    <strong>Desmos</strong>
+                                    <small>Calculadora y gráficas avanzadas</small>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plan Generado -->
+                <div class="plan-section">
+                    <div class="plan-header">
+                        <h3>📊 Plan Generado</h3>
+                        <div class="export-buttons">
+                            
+                        </div>
+                    </div>
+                    
+                    <div id="planGenerado" class="plan-content">
+                        <p class="placeholder">Tu plan aparecerá aquí...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Loading Overlay -->
+        <div id="loadingOverlay" class="loading-overlay">
+            <div class="loading-content">
+                <div class="spinner"></div>
+                <p>🤖 El agente está generando tu plan...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
